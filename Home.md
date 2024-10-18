@@ -1,6 +1,7 @@
 ## Quickstart
 
 After installation you can change the class colors in the addon option.
+
 (ESC -> Options -> Addon Tab -> "ColorTools Class Colors")
 
 There is no Slash Command, Minimap Button or Addon Compartment entry.
