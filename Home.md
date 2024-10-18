@@ -1,3 +1,11 @@
+## Quickstart
+
+After installation you can change the class colors in the addon option.
+(ESC -> Options -> Addon Tab -> "ColorTools Class Colors")
+
+There is no Slash Command, Minimap Button or Addon Compartment entry.
+
+
 ## How to make your addon support CUSTOM_CLASS_COLORS
 Basically, any time you’d look up a value in the `RAID_CLASS_COLORS` table, check for the existence of a global `CUSTOM_CLASS_COLORS` table and — if it exists — get the value from it instead:
 
