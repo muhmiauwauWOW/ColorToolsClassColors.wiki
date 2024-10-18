@@ -1,4 +1,4 @@
-# How to make your addon support CUSTOM_CLASS_COLORS
+## How to make your addon support CUSTOM_CLASS_COLORS
 Basically, any time you’d look up a value in the `RAID_CLASS_COLORS` table, check for the existence of a global `CUSTOM_CLASS_COLORS` table and — if it exists — get the value from it instead:
 
 Old:
