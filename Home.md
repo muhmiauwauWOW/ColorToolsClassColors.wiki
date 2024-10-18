@@ -11,7 +11,7 @@ New:
 
 
 
-Callback usage
+### Callback usage
 
 If your addon creates a local upvalue (variable) for `RAID_CLASS_COLORS`, or maintains its own table of class colors, you should register for the `PLAYER_LOGIN` event and, when it fires, redirect your upvalue to `CUSTOM_CLASS_COLORS` or update your table with the values from `CUSTOM_CLASS_COLORS`.
 
